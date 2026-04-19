@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      height: 100vh;
+    }
+
+    /* Left panel */
+    .login-panel {
+      width: 40%;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    }
+
+    .login-panel h2 {
+      margin-bottom: 20px;
+    }
+
+    .login-panel label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    .login-panel input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .login-panel a {
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 0.9em;
+      margin-bottom: 20px;
+      display: inline-block;
+    }
+
+    .login-panel button {
+      background: #607284;
+      border: none;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 1em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .login-panel button:hover {
+      background: #0056b3;
+    }
+
+   
+    .gradient-panel {
+      flex: 1;
+      background: linear-gradient(to bottom right, #333, #ccc);
+    }
+  </style>
+</head>
+<body>
+  <div class="login-panel">
+    <h2>Sign in</h2>
+    <form>
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+
+      <a href="#">Forgot password?</a>
+      <button type="submit">→</button>
+    </form>
+  </div>
+  <div class="gradient-panel"></div>
+</body>
+</html>
