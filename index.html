@@ -12,7 +12,6 @@
       height: 100vh;
     }
 
-    /* Left panel */
     .login-panel {
       width: 40%;
       background: #fff;
@@ -67,26 +66,39 @@
       background: #0056b3;
     }
 
-   
+    .google-btn {
+      display: inline-block;
+      background: #DB4437;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
     .gradient-panel {
       flex: 1;
-      background: linear-gradient(to bottom right, #333, #ccc);
+      background: linear-gradient(to bottom right, #000000, #ccc);
     }
   </style>
 </head>
 <body>
   <div class="login-panel">
     <h2>Sign in</h2>
-    <form>
-      <label for="username">Username:</label>
-      <input type="text" id="username" name="username" required>
+    <form action="login.php" method="POST">
+      <label for="username">Email:</label>
+      <input type="email" id="username" name="email" required>
 
       <label for="password">Password:</label>
       <input type="password" id="password" name="password" required>
 
-      <a href="#">Forgot password?</a>
+      <a href="forgotpass.html">Forgot password?</a>
       <button type="submit">→</button>
     </form>
+
+    <!-- Google Login Button -->
+    <a href="google_login.php" class="google-btn">Login with Google</a>
   </div>
   <div class="gradient-panel"></div>
 </body>
